@@ -42,3 +42,7 @@ Los siguientes proyectos tendrán lugar próximamente y, por ese motivo, no requ
   * Los detalles de estos clientes están en la BD de las oficinas centrales de MAZE BANK: intranet.maze.bank/basedatos/vips .
   * El usuario de acceso es **suc1212** y la contraseña es el usuario en orden invertido.
   * Hay que dejar preparada la consulta sabiendo que los datos de los clientes VIP tienen exactamente la misma información que los clientes de la sucursal.
+ 
+* Propón un plan de back-up.
+  
+* Prepara entornos de prueba. 
